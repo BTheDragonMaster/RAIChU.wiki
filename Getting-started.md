@@ -3,7 +3,7 @@
 For assembly line-like biosynthesis, e.g. in NRP and PK, the Raichu Input will be in the form of a
 ClusterRepresentation:
 
-***
+
 ```
 Input = ClusterRepresentation(modules: List [ModuleRepresentation(type: Str “PKS” , 
                                                 subtype: Str “PKS_CIS , 
