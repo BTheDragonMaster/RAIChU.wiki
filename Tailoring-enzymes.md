@@ -3,7 +3,7 @@ In modular systems, tailoring enzymes perform reactions after the inline modific
 ***
 | # | Tailoring Enzyme | Reaction performed | Atoms required | Substrate |
 | --- | --- | --- | --- | --- |
-| **Transferation** |  |  |  |  |
+| **Group transfer reactions** |  |  |  |  |
 | 1 | METHYLTRANSFERASE | Methylation | Atom to add methyl group to | None |
 | 2 | C_METHYLTRANSFERASE | Methylation | Carbon atom to add methyl group to | None |
 | 3 | N_METHYLTRANSFERASE | Methylation | Nitrogen atom to add methyl group to  | None |
