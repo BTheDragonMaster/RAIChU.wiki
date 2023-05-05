@@ -23,7 +23,7 @@
 | Ranthipeptides                   |     Freyrasin     |   OXIDATIVE_DOUBLE_BOND_FORMATION                  |     10.1021/jacs.9b01519      |
 | Sactipeptides                   |    Thurincin H      |      OXIDATIVE_DOUBLE_BOND_FORMATION               |        10.1002/anie.201102527  |
 | Spliceotides                    |    No congener characterized     |         SPLICEASE            |        10.1016/j.chempr.2022.09.017 |
-| Streptides                      |         |                     |          |
+| Streptides                      |   Streptide      |   OXIDATIVE_BOND_FORMATION                  |   10.1021/jacs.8b10266       |
 | Thiopeptides                    |   Thiomuracin      |      THREONINE_SERINE_DEHYDRATASE, THIOPEPTIDE_CYCLASE, CYCLODEHYDRATION, METHYLTRANSFERASE, HYDROXYLATION, DOUBLE_BOND_FORMATION EPOXIDATION, DEHYDRATION                 |    10.1021/ja900488a       |
 
 
