@@ -25,6 +25,5 @@
 | Spliceotides                    |         |                     |          |
 | Streptides                      |         |                     |          |
 | Thiopeptides                    |         |                     |          |
-| Thuringinins                   |         |                     |          |
-| Thyroid enzymes                 |         |                     |          |
+
 
