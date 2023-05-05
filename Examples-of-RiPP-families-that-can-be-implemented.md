@@ -15,14 +15,16 @@
 | Lanthipeptide Class III         |     Labyrinthopeptin     |       LANTHIONINE_SYNTHETASE              |   10.1002/anie.200905773       |
 | LAP (linear azoline containing peptides) |   Microcin B17                  |    CYCLODEHYDRATION      | 10.1126/science.274.5290.1188 |
 | Lassopeptides                   |   Streptomonomicin      |     PROTEASE, MACROLACTAM_SYNTHASE                |    10.1016/j.chembiol.2014.11.017       |
-| Microviridins                   |         |                     |          |
+| Microviridins                   |   Microviridin B     |       ACETYL_TRANSFERASE              |     doi/10.1002/anie.200802730     |
 | Orbitides                       |         |                     |          |
 | Phallotoxins                    |         |                     |          |
+| Plesiocins                    |         |                     |     10.1021/acs.biochem.9b00803     |
 | Proteusins                      |         |                     |          |
 | Rantipeptides                   |         |                     |          |
 | Sactipeptides                   |         |                     |          |
 | Spliceotides                    |         |                     |          |
 | Streptides                      |         |                     |          |
 | Thiopeptides                    |         |                     |          |
+| Thuringinins                   |         |                     |          |
 | Thyroid enzymes                 |         |                     |          |
 
