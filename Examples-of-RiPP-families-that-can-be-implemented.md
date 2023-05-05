@@ -16,11 +16,11 @@
 | LAP (linear azoline containing peptides) |   Microcin B17                  |    CYCLODEHYDRATION      | 10.1126/science.274.5290.1188 |
 | Lassopeptides                   |   Streptomonomicin      |     PROTEASE, MACROLACTAM_SYNTHASE                |    10.1016/j.chembiol.2014.11.017       |
 | Microviridins                   |   Microviridin B     |       ACETYL_TRANSFERASE              |     doi/10.1002/anie.200802730     |
-| Orbitides                       |         |                     |          |
-| Phallotoxins                    |         |                     |          |
-| Plesiocins                    |         |                     |     10.1021/acs.biochem.9b00803     |
-| Proteusins                      |         |                     |          |
-| Rantipeptides                   |         |                     |          |
+| Orbitides                       |   Segetalin A       |                     |   10.1074/jbc.M112.437947        |
+| Phallotoxins                    |   Phalloidin      |            OXIDATIVE_BOND_FORMATION, HYDROXYLATION          |    10.1002/jlac.199119910132      |
+| Plesiocins                    |    Plesiocin     |                     |     10.1021/acs.biochem.9b00803     |
+| Proteusins                      |     Polytheonamide A    |     C_METHYLTRANSFERASE, N_METHYLTRANSFERASE, AMINO_ACID_EPIMERASE, DEHYDRATASE, HYDROXYLATION, MONOAMINE_OXIDASE, DOUBLE_BOND_SHIFT  (ARGINASE)                |     10.1038/nchem.2666     |
+| Ranthipeptides                   |     Freyrasin     |   OXIDATIVE_DOUBLE_BOND_FORMATION                  |     10.1021/jacs.9b01519      |
 | Sactipeptides                   |         |                     |          |
 | Spliceotides                    |         |                     |          |
 | Streptides                      |         |                     |          |
