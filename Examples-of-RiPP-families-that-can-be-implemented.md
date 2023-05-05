@@ -10,11 +10,11 @@
 | Cyanobactins                    |   Trunkamide       |         CYCLODEHYDRATION, PRENYLTRANSFERASE            |10.1021/jo9914566       |
 | Cyclotides           |   Kalata B1      |         OXIDATIVE_BOND_FORMATION            |  10.1002/pro.5560031022        |
 | Dikaritins                      |    Ustiloxin B     | ACYLTRANSFERASE, HYDROXYLATION, METHYLTRANSFERASE, OXIDATIVE_BOND_FORMATION                     |   10.1016/j.fgb.2014.04.011       |
-| Lanthipeptide Class I           |         |                     |          |
-| Lanthipeptide Class II          |         |                     |          |
-| Lanthipeptide Class III         |         |                     |          |
-| LAP (linear azoline containing peptides) | |                     |          |
-| Lassopeptides                   |         |                     |          |
+| Lanthipeptide Class I           |   Nisin      |   THREONINE_SERINE_DEHYDRATASE, LANTHIPEPTIDE_CYCLASE                  |    10.1128/jb.16.5.321-325.1928      |
+| Lanthipeptide Class II          |    Cytolysin    |        THREONINE_SERINE_DEHYDRATASE, LANTHIPEPTIDE_CYCLASE             |    10.1128/jb.176.23.7335-7344.1994      |
+| Lanthipeptide Class III         |     Labyrinthopeptin     |       LANTHIONINE_SYNTHETASE              |   10.1002/anie.200905773       |
+| LAP (linear azoline containing peptides) |   Microcin B17                  |    CYCLODEHYDRATION      | 10.1126/science.274.5290.1188 |
+| Lassopeptides                   |   Streptomonomicin      |     PROTEASE, MACROLACTAM_SYNTHASE                |    10.1016/j.chembiol.2014.11.017       |
 | Microviridins                   |         |                     |          |
 | Orbitides                       |         |                     |          |
 | Phallotoxins                    |         |                     |          |
