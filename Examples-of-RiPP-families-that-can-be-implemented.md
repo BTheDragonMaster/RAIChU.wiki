@@ -7,9 +7,9 @@
 | Biarylitides                    |    Biarylitide YYH     |    OXIDATIVE_BOND_FORMATION                 |          10.1016/j.chembiol.2020.11.009 |
 | Borosins                        |   Omphalotin      |      N_METHYLTRANSFERASE               | 10.1002/anie.201703488         |
 | Cihunamides                     |   Cihunamide A      |      OXIDATIVE_BOND_FORMATION               |     10.1002/anie.202300998    |
-| Cyanobactins                    |         |                     |          |
-| Cyclotides           |         |                     |          |
-| Glycosins                       |         |                     |          |
+| Cyanobactins                    |   Trunkamide       |         CYCLODEHYDRATION, PRENYLTRANSFERASE            |10.1021/jo9914566       |
+| Cyclotides           |   Kalata B1      |         OXIDATIVE_BOND_FORMATION            |  10.1002/pro.5560031022        |
+| Dikaritins                      |    Ustiloxin B     | ACYLTRANSFERASE, HYDROXYLATION, METHYLTRANSFERASE, OXIDATIVE_BOND_FORMATION                     |   10.1016/j.fgb.2014.04.011       |
 | Lanthipeptide Class I           |         |                     |          |
 | Lanthipeptide Class II          |         |                     |          |
 | Lanthipeptide Class III         |         |                     |          |
