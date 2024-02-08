@@ -110,6 +110,16 @@ To get all possible tailoring reactions, one can use the
 from run_raichu.py.
 
 # Running RAIChU
-For modular systems, the draw_cluster_from_modular_cluster_representation(cluster)` function from `general.py` can be used. It will use the `build_cluster()` function to initialize the cluster, compute the structures, do the tailoring enzyme tailoring, draw the product and then visualize the whole cluster.
-For non modular systems, there are very similar functions called `draw_terpene_structure_from_terpene_cluster(terpene_cluster)`, `draw_alkaloid_structure_from_alkaloid_cluster(alkaloid_cluster)` and `draw_ripp_structure_from_ripp_cluster(ripp_cluster)` availiable. 
+For modular systems, the 
+`draw_cluster_from_modular_cluster_representation(cluster)` 
+function from 
+`general.py` 
+can be used. It will use the 
+`build_cluster()`
+ function to initialize the cluster, compute the structures, do the tailoring enzyme tailoring, draw the product and then visualize the whole cluster.
+For non-modular systems, there are very similar functions called 
+`draw_terpene_structure_from_terpene_cluster(terpene_cluster)`
+`draw_alkaloid_structure_from_alkaloid_cluster(alkaloid_cluster)`
+`draw_ripp_structure_from_ripp_cluster(ripp_cluster)` 
+availiable. 
 
