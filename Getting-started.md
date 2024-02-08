@@ -55,10 +55,10 @@ Tailoring enzymes do not need to be present, as in this example (the number 5 in
                                          )
 ```
 
-Modular sytems can also be incoded in a tab-seperated file. A template for this can be found at raichu/examples/example_tab_separated_input_file.txt.
+Modular systems can also be encoded in a tab-separated file. A template for this can be found at raichu/examples/example_tab_separated_input_file.txt.
 Additionally, antiSMASH (v 7) output genbank files can be read in and drawn automatically by using antismash.py <input.gbk> <output.svg>.
-To generate a seperated input file from antiSMASH output use the parse_antismash_to_cluster_file function in antismash.py-
-##RiPPs
+To generate a seperated input file from antiSMASH output use the parse_antismash_to_cluster_file function in general.py
+## RiPPs
 RiPPs are encoded in a RiPP_Cluster by specifying the complete precursor (just for drawing marble representations), the precursor used for chemical reactions, the macrocyclizations, cleavage sites and the tailoring enzymes:
 ```
     ripp_cluster = RiPP_Cluster("trpA", "mkaekslkayawyiwy", "mkaekslkayawyiwy",
@@ -84,7 +84,7 @@ terpene_cluster = Terpene_Cluster("limonene_synthase", "GERANYL_PYROPHOSPHATE",
 The MacrocyclizationRepresentation always takes two atoms, for more complex cyclization patterns, multiple cyclizations can be chained behind each other in the macrocyclizations list.
 
 ##Alkalois
-Alkaloids are encoded in a Alkaloid_Cluster by specifying the precursor amino acid and tailoring reactions:
+Alkaloids are encoded in an Alkaloid_Cluster by specifying the precursor amino acid and tailoring reactions:
 ```
     alkaloid_cluster = Alkaloid_Cluster("phenylalanine",tailoring_enzymes_representation=[
                             TailoringRepresentation("pseudo_decarboxylase", "DECARBOXYLASE", [["C_9"]]),
@@ -105,7 +105,7 @@ It is important to know, that the sites are encoded as a list of list of all ato
 ```
 TailoringRepresentation("tpdF", "HYDROXYLASE",[["C_3"], ["C_89"]])
 ```
-To get all possible tailoring reactions, one can use the get_tailoring_sites(structure) from run_raichu.py.
+To get all possible tailoring reactions, one can use the get_tailoring_sites(structure, enzyme_name) from run_raichu.py.
 
 # Running RAIChU
 For modular systems, the draw_cluster(cluster) function from run raichu can be used. It will use the cluster.build_cluster() function to initialize the cluster, compute the structures, do the tailoring enzyme tailoring, draw the product and then visualize the whole cluster.
