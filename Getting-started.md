@@ -54,6 +54,10 @@ Tailoring enzymes do not need to be present, as in this example (the number 5 in
                                                                ])]
                                          )
 ```
+
+Modular sytems can also be incoded in a tab-seperated file. A template for this can be found at raichu/examples/example_tab_separated_input_file.txt.
+Additionally, antiSMASH (v 7) output genbank files can be read in and drawn automatically by using antismash.py <input.gbk> <output.svg>.
+To generate a seperated input file from antiSMASH output use the parse_antismash_to_cluster_file function in antismash.py-
 ##RiPPs
 RiPPs are encoded in a RiPP_Cluster by specifying the complete precursor (just for drawing marble representations), the precursor used for chemical reactions, the macrocyclizations, cleavage sites and the tailoring enzymes:
 ```
