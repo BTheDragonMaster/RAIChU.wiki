@@ -38,8 +38,7 @@ In modular systems, tailoring enzymes perform reactions after the inline modific
 | 29 | LANTHIONINE_SYNTHETASE | Lanthionine formation | Sulfur of cysteine or beta carbon of serine/threonine (for carbon bridge) + beta carbon of serine/threonine | None |
 | 30 | THIOPEPTIDE_CYCLASE |  Formation of nitrogen-containing six-membered ring in thiopeptides | Beta carbon of dehydratased serine/threonine for which the upstream amino acid **is not** used in the 6 membered ring + Beta carbon of dehydratased serine/threonine for which the upstream amino acid **is** used in the 6 membered ring | None |
 | **Epimerization** |  |  |  |
-| 31 | AMINO_ACID_EPIMERASE | Amino acid epimerization | Alpha carbon of the amino acid to be epimerased 
-| None |
+| 31 | AMINO_ACID_EPIMERASE | Amino acid epimerization | Alpha carbon of the amino acid to be epimerased | None |
 | **Bond breakage** |  |  |  |
 | 33 | HYDROLASE | Hydrolysis of bond | Both atoms of the bond to be hydrolysed | None |
 | 33 | REDUCTIVE_LYASE | Reductive bond breakage | Both atoms of the bond to be lysed | None |
