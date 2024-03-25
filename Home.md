@@ -5,8 +5,7 @@ Our tool is particularly adept at visualizing the sequence of tailoring reaction
 However, it's important to note that while RAIChU strives for accuracy, the nature of some reactions, such as cationic cascade reactions in terpenes, necessitates programmatic shortcuts, potentially leading to simplified representations of reaction intermediates. To address this, RAIChU offers a summarized pathway view, highlighting only the initial and final intermediates for a clearer, albeit simplified, overview.
 
 Explore our wiki to dive deeper into RAIChU's features and capabilities:
-
-    [Home](https://github.com/SophieVromans/RAIChU/wiki)
+[Home](https://github.com/SophieVromans/RAIChU/wiki)
     [Getting Started with RAIChU](https://github.com/SophieVromans/RAIChU/wiki/Getting-Started)
     [Visualizing Tailoring Reactions and instructions on tailoring enzymes](https://github.com/SophieVromans/RAIChU/wiki/Tailoring-enzymes)
     [Examples of implemented RiPP families](https://github.com/SophieVromans/RAIChU/wiki/Examples-of-RiPP-families-that-can-be-implemented)
