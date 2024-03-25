@@ -8,6 +8,6 @@ Explore our wiki to dive deeper into RAIChU's features and capabilities:
 
     [Home](https://github.com/SophieVromans/RAIChU/wiki)
     [Getting Started with RAIChU](https://github.com/SophieVromans/RAIChU/wiki/Getting-Started)
-    [Visualizing Tailoring Reactions](https://github.com/SophieVromans/RAIChU/wiki/Visualizing-Tailoring-Reactions)
-    [Advanced Features](https://github.com/SophieVromans/RAIChU/wiki/Advanced-Features)
+    [Visualizing Tailoring Reactions and instructions on tailoring enzymes](https://github.com/SophieVromans/RAIChU/wiki/Tailoring-enzymes)
+    [Examples of implemented RiPP families](https://github.com/SophieVromans/RAIChU/wiki/Examples-of-RiPP-families-that-can-be-implemented)
     [FAQs](https://github.com/SophieVromans/RAIChU/wiki/FAQs)
