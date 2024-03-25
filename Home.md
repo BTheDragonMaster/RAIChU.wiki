@@ -7,8 +7,8 @@ However, it's important to note that while RAIChU strives for accuracy, the natu
 Explore our wiki to dive deeper into RAIChU's features and capabilities:
 [Home](https://github.com/SophieVromans/RAIChU/wiki)
 
-    [Getting Started with RAIChU](https://github.com/SophieVromans/RAIChU/wiki/Getting-Started)
+[Getting Started with RAIChU](https://github.com/SophieVromans/RAIChU/wiki/Getting-Started)
 
-    [Visualizing Tailoring Reactions and instructions on tailoring enzymes](https://github.com/SophieVromans/RAIChU/wiki/Tailoring-enzymes)
+[Visualizing Tailoring Reactions and instructions on tailoring enzymes](https://github.com/SophieVromans/RAIChU/wiki/Tailoring-enzymes)
 
-    [Examples of implemented RiPP families](https://github.com/SophieVromans/RAIChU/wiki/Examples-of-RiPP-families-that-can-be-implemented)
+[Examples of implemented RiPP families](https://github.com/SophieVromans/RAIChU/wiki/Examples-of-RiPP-families-that-can-be-implemented)
