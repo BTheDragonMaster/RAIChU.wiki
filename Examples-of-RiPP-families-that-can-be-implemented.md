@@ -24,7 +24,7 @@
 | Sactipeptides                   |    Thurincin H      |      OXIDATIVE_DOUBLE_BOND_FORMATION               |        10.1002/anie.201102527  |
 | Spliceotides                    |    No congener characterized     |         SPLICEASE            |        10.1016/j.chempr.2022.09.017 |
 | Streptides                      |   Streptide      |   OXIDATIVE_BOND_FORMATION                  |   10.1021/jacs.8b10266       |
-| Thiopeptides                    |   Thiomuracin      |      THREONINE_SERINE_DEHYDRATASE, THIOPEPTIDE_CYCLASE, CYCLODEHYDRATION, METHYLTRANSFERASE, HYDROXYLATION, DOUBLE_BOND_FORMATION EPOXIDATION, DEHYDRATION                 |    10.1021/ja900488a       |
-| Thiopeptides                    |   Thiopeptin      |      THREONINE_SERINE_DEHYDRATASE, THIOPEPTIDE_CYCLASE, CYCLODEHYDRATION, METHYLTRANSFERASE, HYDROXYLATION, DOUBLE_BOND_FORMATION EPOXIDATION, DEHYDRATION, THIOAMIDATION            |    10.1021/ja900488a       |
+| Thiopeptides                    |   Thiomuracin      |      THREONINE_SERINE_DEHYDRATASE, THIOPEPTIDE_CYCLASE, CYCLODEHYDRATION, METHYLTRANSFERASE, HYDROXYLATION, DOUBLE_BOND_FORMATION, EPOXIDATION, DEHYDRATION                 |    10.1021/ja900488a       |
+| Thiopeptides                    |   Thiopeptin      |      THREONINE_SERINE_DEHYDRATASE, THIOPEPTIDE_CYCLASE, CYCLODEHYDRATION, METHYLTRANSFERASE, HYDROXYLATION, DOUBLE_BOND_FORMATION, EPOXIDATION, DEHYDRATION, THIOAMIDATION            |    10.1021/ja900488a       |
 | Graspetides                      |   Microviridin      |   OMEGA_THIOESTER, OMEGA_ESTER, OMEGA_AMIDE  |  10.1016/j.trechm.2023.04.003 |
 
