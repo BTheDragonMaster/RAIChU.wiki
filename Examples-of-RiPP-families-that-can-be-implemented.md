@@ -13,7 +13,7 @@
 | Lanthipeptide Class I           |   Nisin      |   THREONINE_SERINE_DEHYDRATASE, LANTHIPEPTIDE_CYCLASE                  |    10.1128/jb.16.5.321-325.1928      |
 | Lanthipeptide Class II          |    Cytolysin    |        THREONINE_SERINE_DEHYDRATASE, LANTHIPEPTIDE_CYCLASE             |    10.1128/jb.176.23.7335-7344.1994      |
 | Lanthipeptide Class III         |     Labyrinthopeptin     |       LANTHIONINE_SYNTHETASE              |   10.1002/anie.200905773       |
-| LAP (linear azoline containing peptides) |   Microcin B17 , Bottromycin                |    CYCLODEHYDRATION, MACROLACTAMIDINATION      | 10.1126/science.274.5290.1188, 10.1039/npr.D0NP00097C |
+| LAP (linear azoline containing peptides) |   Microcin B17 , Bottromycin                |    CYCLODEHYDRATION, MACROLACTAMIDINATION      | 10.1126/science.274.5290.1188 10.1039/npr.D0NP00097C |
 | Lassopeptides                   |   Streptomonomicin      |     PROTEASE, MACROLACTAM_SYNTHASE                |    10.1016/j.chembiol.2014.11.017       |
 | Microviridins                   |   Microviridin B     |       ACETYL_TRANSFERASE              |     10.1002/anie.200802730     |
 | Orbitides                       |   Segetalin A       |                     |   10.1074/jbc.M112.437947        |
