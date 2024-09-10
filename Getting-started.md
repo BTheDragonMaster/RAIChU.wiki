@@ -58,7 +58,7 @@ Tailoring enzymes do not need to be present, as in this example (the number 5 in
 Modular systems can also be encoded in a tab-separated file. A template for this can be found at examples/example_tab_separated_input/cluster.txt. This cluster can be run as follows:
 
 ```
-python raichu/validations/rerun_cluster.py examples/example_tab_separated_input/
+python raichu/validation/rerun_cluster.py examples/example_tab_separated_input/
 ```
 
 Additionally, antiSMASH (v 7) output genbank files can be read in and drawn automatically by using antismash.py <input.gbk> <output.svg>.
